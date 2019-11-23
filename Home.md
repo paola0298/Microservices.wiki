@@ -26,3 +26,56 @@ Se debe realizar
    * Creación del algoritmo de compresión de Huffman.
    * Utilización del algoritmo de Huffman para la compresión de archivos.
 
+### Distribución de historias de usuario por criticalidad
+
+### Plan de iteraciones
+Iteración 1
+* Crear container que ejecute Apache Httpd. 
+* Creación de la tabla donde se mostrarán los archivos almacenados (Material UI de Google para React). 
+
+Iteración 2
+* Crear container que ejecute NodeJS.
+* Colocar la lista de usuarios y permisos en XML al container. 
+* Creación de ventana de login.
+* Comunicar el container con la aplicación web mediante http. 
+
+Iteración 3
+* Crear el container de bases de datos MySQL. 
+* Crear la estructura de la base de datos. 
+
+Iteración 4
+* Crear el container con Liberty para el API en Java. 
+* Permitir subir archivos desde la aplicación web. 
+
+Iteración 5
+* Crear un container con Spring Boot. 
+* Creación del algoritmo de Huffman. 
+* Utilización del algoritmo de Huffman para la compresión de archivos. 
+
+Iteración 6
+* Mostrar los archivos subidos en la aplicación Web.
+* Permitir descargar los archivos almacenados en la BD.
+
+Iteración 7
+* Creación de espacio en la interfaz que permita visualizar todos los datos relevantes de los archivos. 
+
+### Asiganación de tareas a cada miembro del equipo
+Marlon
+* Crear container que ejecute Apache httpd.
+* Creación de la tabla donde se mostrarán los archivos almacenados (Material UI de Google para React).
+* Permitir subir archivos desde la aplicación web.
+* Mostrar los archivos subidos en la aplicación web.
+* Creación de espacio en la interfaz que permita visualizar todos los datos relevantes de los archivos.
+* Colocar la lista de usuarios y permisos en XML al container.
+* Comunicar el container con la aplicación web mediante Http.
+* Creación del algoritmo de compresión de Huffman.
+
+Paola
+* Crear el container de bases de datos MySQL.
+* Crear el container con liberty para el API en Java.
+* Crear la estructura de la base de datos.
+* Permitir descargar los archivos almacenados en la BD.
+* Crear el container que ejecute NodeJS.
+* Creación de ventana de login.
+* Crear container con un spring boot.
+* Utilización del algoritmo de Huffman para la compresión de archivos.
