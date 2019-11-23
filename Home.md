@@ -1,6 +1,6 @@
 # Microservicios
 ## Descripción del problema
-Se debe realizar 
+Se debe realizar una aplicación web haciendo uso de contenedores de docker, la cual consiste en un servicio de almacenamiento con compresión en la nube. Ésta aplicación va a tener diferentes microservicios, uno para la interfaz de usuario, otro para el servicio de compresión de archivos, otro que contiene MySQL para el almacenamiento de archivos y el último para el manejo de la base de datos.
 
 ### Historias de usuario y descomposición en tareas
 * Como usuario espero que haya una aplicación web en la que pueda subir archivos para que sean almacenados.
@@ -83,7 +83,10 @@ Paola
 * Utilización del algoritmo de Huffman para la compresión de archivos.
 
 ### Descripción de las estructuras de datos desarrollados
+Se creo un árbol que es utilizado en el algoritmo de compresión, el cual se utiliza para descomprimir una cadena de bytes a su estado original.
 
 ### Descripción detallada de los algoritmos desarrollados
+Se desarrolló el algoritmo de compresión utilizando los códigos de Huffman, el cual crea un árbol en base a las ocurrencias de cada caracter en una cadena de caracteres, el cual es luego utilizado para obtener los códigos comprimidos, y que se pueden descomprimir haciendo uso del mismo árbol.
 
 ### Problemas encontrados en forma de bugs de github
+Ver [Issues](https://github.com/paola0298/Microservices/issues)
