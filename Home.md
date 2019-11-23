@@ -59,7 +59,7 @@ Iteración 6
 Iteración 7
 * Creación de espacio en la interfaz que permita visualizar todos los datos relevantes de los archivos. 
 
-### Asiganación de tareas a cada miembro del equipo
+### Asignación de tareas a cada miembro del equipo
 Marlon
 * Crear container que ejecute Apache httpd.
 * Creación de la tabla donde se mostrarán los archivos almacenados (Material UI de Google para React).
@@ -79,3 +79,9 @@ Paola
 * Creación de ventana de login.
 * Crear container con un spring boot.
 * Utilización del algoritmo de Huffman para la compresión de archivos.
+
+### Descripción de las estructuras de datos desarrollados
+
+### Descripción detallada de los algoritmos desarrollados
+
+### Problemas encontrados en forma de bugs de github
