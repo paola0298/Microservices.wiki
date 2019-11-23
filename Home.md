@@ -28,6 +28,8 @@ Se debe realizar
 
 ### Distribución de historias de usuario por criticalidad
 
+![](https://github.com/paola0298/Microservices/blob/master/imagen.png)
+
 ### Plan de iteraciones
 Iteración 1
 * Crear container que ejecute Apache Httpd. 
